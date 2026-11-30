@@ -2,7 +2,7 @@
 // Fuente: tsale/EDR-Telemetry + data/vendor_metadata.json
 window.EDR_DATA = {
   "source": "https://github.com/tsale/EDR-Telemetry",
-  "lastImport": "2026-11-23",
+  "lastImport": "2026-11-30",
   "vendors": [
     {
       "id": "Auditd",
@@ -1893,6 +1893,38 @@ window.EDR_DATA = {
       }
     },
     {
+      "id": "Sophos",
+      "canonical": "Sophos",
+      "name": "Sophos",
+      "color": "",
+      "website": "",
+      "product": "",
+      "productUrl": "",
+      "docsUrl": "",
+      "logo": "",
+      "gartner": "",
+      "forrester": "",
+      "ens": "",
+      "strengths": "",
+      "cautions": "",
+      "notableCves": [],
+      "incidents": [],
+      "perOs": {
+        "windows": {
+          "present": true,
+          "score": 62.5
+        },
+        "linux": {
+          "present": false,
+          "score": 0
+        },
+        "macos": {
+          "present": false,
+          "score": 0
+        }
+      }
+    },
+    {
       "id": "Symantec SES Complete",
       "canonical": "Symantec SES Complete",
       "name": "Symantec SES Complete",
@@ -2225,7 +2257,7 @@ window.EDR_DATA = {
       "perOs": {
         "windows": {
           "present": true,
-          "score": 59.6
+          "score": 61.4
         },
         "linux": {
           "present": false,
@@ -2585,6 +2617,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -2614,6 +2647,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "no",
+            "Sophos": "no",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "no",
@@ -2643,6 +2677,7 @@ window.EDR_DATA = {
             "Padvish XDR": "partial",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -2672,6 +2707,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -2701,6 +2737,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -2717,22 +2754,23 @@ window.EDR_DATA = {
             "C-Prot": "no",
             "Carbon Black": "yes",
             "Cortex XDR": "yes",
-            "CrowdStrike": "pending",
-            "Cybereason": "pending",
+            "CrowdStrike": "no",
+            "Cybereason": "no",
             "Cylance": "yes",
             "ESET Inspect": "partial",
             "Elastic": "yes",
-            "FortiEDR": "pending",
-            "Harfanglab": "pending",
-            "LimaCharlie": "pending",
+            "FortiEDR": "no",
+            "Harfanglab": "no",
+            "LimaCharlie": "no",
             "MDE": "yes",
             "OpenEDR": "no",
             "Padvish XDR": "partial",
-            "Qualys": "pending",
-            "SentinelOne": "pending",
-            "Symantec SES Complete": "pending",
+            "Qualys": "no",
+            "SentinelOne": "no",
+            "Sophos": "yes",
+            "Symantec SES Complete": "no",
             "Sysmon": "no",
-            "Trellix": "pending",
+            "Trellix": "yes",
             "Trend Micro": "pending",
             "Uptycs": "enabling",
             "WatchGuard": "no"
@@ -2759,6 +2797,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "no",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -2788,6 +2827,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "no",
             "SentinelOne": "no",
+            "Sophos": "no",
             "Symantec SES Complete": "no",
             "Sysmon": "yes",
             "Trellix": "no",
@@ -2817,6 +2857,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -2846,6 +2887,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "yes",
             "SentinelOne": "no",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -2875,6 +2917,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -2904,6 +2947,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "no",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -2933,6 +2977,7 @@ window.EDR_DATA = {
             "Padvish XDR": "partial",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -2962,6 +3007,7 @@ window.EDR_DATA = {
             "Padvish XDR": "eventlog",
             "Qualys": "eventlog",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -2991,6 +3037,7 @@ window.EDR_DATA = {
             "Padvish XDR": "eventlog",
             "Qualys": "eventlog",
             "SentinelOne": "eventlog",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -3020,6 +3067,7 @@ window.EDR_DATA = {
             "Padvish XDR": "eventlog",
             "Qualys": "eventlog",
             "SentinelOne": "eventlog",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -3049,6 +3097,7 @@ window.EDR_DATA = {
             "Padvish XDR": "eventlog",
             "Qualys": "eventlog",
             "SentinelOne": "yes",
+            "Sophos": "eventlog",
             "Symantec SES Complete": "yes",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -3078,6 +3127,7 @@ window.EDR_DATA = {
             "Padvish XDR": "eventlog",
             "Qualys": "eventlog",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "yes",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -3107,6 +3157,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "enabling",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -3136,6 +3187,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "no",
+            "Sophos": "yes",
             "Symantec SES Complete": "enabling",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -3165,6 +3217,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "enabling",
+            "Sophos": "yes",
             "Symantec SES Complete": "partial",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -3194,6 +3247,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -3223,6 +3277,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "no",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3252,6 +3307,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -3281,6 +3337,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -3310,6 +3367,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "no",
             "SentinelOne": "no",
+            "Sophos": "no",
             "Symantec SES Complete": "no",
             "Sysmon": "yes",
             "Trellix": "no",
@@ -3339,6 +3397,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "no",
             "SentinelOne": "no",
+            "Sophos": "no",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3368,6 +3427,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -3397,6 +3457,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "no",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -3426,6 +3487,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -3455,6 +3517,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "eventlog",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3484,6 +3547,7 @@ window.EDR_DATA = {
             "Padvish XDR": "eventlog",
             "Qualys": "eventlog",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -3513,6 +3577,7 @@ window.EDR_DATA = {
             "Padvish XDR": "eventlog",
             "Qualys": "eventlog",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3542,6 +3607,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3571,6 +3637,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "enabling",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -3600,6 +3667,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "no",
             "SentinelOne": "no",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3629,6 +3697,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "no",
             "Sysmon": "yes",
             "Trellix": "no",
@@ -3658,6 +3727,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "no",
+            "Sophos": "no",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3687,6 +3757,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "no",
             "SentinelOne": "partial",
+            "Sophos": "no",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3716,6 +3787,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "no",
             "SentinelOne": "no",
+            "Sophos": "no",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3745,6 +3817,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "no",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "enabling",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3774,6 +3847,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "no",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "enabling",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3803,6 +3877,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "no",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "no",
@@ -3832,6 +3907,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "no",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "pending",
             "Sysmon": "no",
             "Trellix": "pending",
@@ -3861,6 +3937,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "no",
             "SentinelOne": "enabling",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "yes",
             "Trellix": "no",
@@ -3890,6 +3967,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "no",
             "SentinelOne": "enabling",
+            "Sophos": "yes",
             "Symantec SES Complete": "no",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -3919,6 +3997,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "enabling",
             "Sysmon": "yes",
             "Trellix": "pending",
@@ -3948,6 +4027,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "enabling",
             "Sysmon": "yes",
             "Trellix": "pending",
@@ -3977,6 +4057,7 @@ window.EDR_DATA = {
             "Padvish XDR": "eventlog",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "enabling",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -4006,6 +4087,7 @@ window.EDR_DATA = {
             "Padvish XDR": "eventlog",
             "Qualys": "no",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "enabling",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -4035,6 +4117,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "enabling",
             "Sysmon": "no",
             "Trellix": "pending",
@@ -4064,6 +4147,7 @@ window.EDR_DATA = {
             "Padvish XDR": "no",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "enabling",
             "Sysmon": "yes",
             "Trellix": "pending",
@@ -4093,6 +4177,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "eventlog",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "partial",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -4122,6 +4207,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "eventlog",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "partial",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -4151,6 +4237,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "eventlog",
             "SentinelOne": "yes",
+            "Sophos": "no",
             "Symantec SES Complete": "partial",
             "Sysmon": "yes",
             "Trellix": "yes",
@@ -4180,6 +4267,7 @@ window.EDR_DATA = {
             "Padvish XDR": "eventlog",
             "Qualys": "yes",
             "SentinelOne": "eventlog",
+            "Sophos": "no",
             "Symantec SES Complete": "no",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -4209,6 +4297,7 @@ window.EDR_DATA = {
             "Padvish XDR": "yes",
             "Qualys": "yes",
             "SentinelOne": "yes",
+            "Sophos": "yes",
             "Symantec SES Complete": "yes",
             "Sysmon": "no",
             "Trellix": "yes",
@@ -4236,6 +4325,7 @@ window.EDR_DATA = {
         "Padvish XDR",
         "Qualys",
         "SentinelOne",
+        "Sophos",
         "Symantec SES Complete",
         "Sysmon",
         "Trellix",
@@ -4312,6 +4402,10 @@ window.EDR_DATA = {
           "score": 77.4,
           "counted": 57
         },
+        "Sophos": {
+          "score": 62.5,
+          "counted": 57
+        },
         "Symantec SES Complete": {
           "score": 47.4,
           "counted": 57
@@ -4321,7 +4415,7 @@ window.EDR_DATA = {
           "counted": 57
         },
         "Trellix": {
-          "score": 59.6,
+          "score": 61.4,
           "counted": 57
         },
         "Trend Micro": {
@@ -7027,6 +7121,72 @@ window.EDR_DATA = {
           },
           "DS0005": {
             "score": 100.0,
+            "features": 3
+          },
+          "DS0012": {
+            "score": 100.0,
+            "features": 1
+          }
+        },
+        "Sophos": {
+          "DS0009": {
+            "score": 60.0,
+            "features": 5
+          },
+          "DS0011": {
+            "score": 100.0,
+            "features": 1
+          },
+          "DS0022": {
+            "score": 70.0,
+            "features": 10
+          },
+          "DS0002": {
+            "score": 90.0,
+            "features": 4
+          },
+          "DS0028": {
+            "score": 60.0,
+            "features": 1
+          },
+          "DS0029": {
+            "score": 100.0,
+            "features": 5
+          },
+          "DS0024": {
+            "score": 100.0,
+            "features": 3
+          },
+          "DS0003": {
+            "score": 100.0,
+            "features": 3
+          },
+          "DS0019": {
+            "score": 100.0,
+            "features": 3
+          },
+          "DS0027": {
+            "score": 0.0,
+            "features": 1
+          },
+          "DS0016": {
+            "score": 0.0,
+            "features": 3
+          },
+          "DS0026": {
+            "score": 100.0,
+            "features": 1
+          },
+          "DS0023": {
+            "score": 100.0,
+            "features": 2
+          },
+          "DS0013": {
+            "score": 50.0,
+            "features": 6
+          },
+          "DS0005": {
+            "score": 0.0,
             "features": 3
           },
           "DS0012": {
