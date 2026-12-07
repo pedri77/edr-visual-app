@@ -2,7 +2,7 @@
 // Fuente: tsale/EDR-Telemetry + data/vendor_metadata.json
 window.EDR_DATA = {
   "source": "https://github.com/tsale/EDR-Telemetry",
-  "lastImport": "2026-11-30",
+  "lastImport": "2026-12-07",
   "vendors": [
     {
       "id": "Auditd",
