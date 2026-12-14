@@ -2,7 +2,7 @@
 // Fuente: tsale/EDR-Telemetry + data/vendor_metadata.json
 window.EDR_DATA = {
   "source": "https://github.com/tsale/EDR-Telemetry",
-  "lastImport": "2026-12-07",
+  "lastImport": "2026-12-14",
   "vendors": [
     {
       "id": "Auditd",
@@ -2236,6 +2236,15 @@ window.EDR_DATA = {
           "score": 5.5,
           "published": "2022-12-16",
           "description": "Improper preservation of permissions vulnerability in Trellix Endpoint Agent (xAgent) prior to V35.31.22 on Windows allows a local user with administrator privileges to bypass the product protection to uninstall the agent via incorrectly ap",
+          "note": "",
+          "source": "nvd"
+        },
+        {
+          "id": "CVE-2026-13403",
+          "severity": "Unknown",
+          "score": null,
+          "published": "2026-12-14",
+          "description": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the serve",
           "note": "",
           "source": "nvd"
         }
